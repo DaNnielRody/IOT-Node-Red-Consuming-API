@@ -1,0 +1,9 @@
+{
+  "name": "node-red-user",
+  "version": "1.0.0",
+  "description": "Node-RED with Dashboard",
+  "dependencies": {
+    "node-red": "4.1.1",
+    "node-red-dashboard": "^2.19.4"
+  }
+}

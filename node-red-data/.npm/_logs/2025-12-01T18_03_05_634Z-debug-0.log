@@ -1,0 +1,742 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.19.5
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/.npmrc
+5 silly config load:file:/usr/src/node-red/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm remove @flowfuse/node-red-dashboard
+8 verbose argv "remove" "@flowfuse/node-red-dashboard"
+9 verbose logfile logs-max:10 dir:/data/.npm/_logs/2025-12-01T18_03_05_634Z-
+10 verbose logfile /data/.npm/_logs/2025-12-01T18_03_05_634Z-debug-0.log
+11 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly reify mark retired [ '/data/node_modules/@babel/helper-string-parser' ]
+15 silly reify mark retired [ '/data/node_modules/@babel/helper-validator-identifier' ]
+16 silly reify mark retired [
+16 silly reify   '/data/node_modules/@babel/parser',
+16 silly reify   '/data/node_modules/.bin/parser'
+16 silly reify ]
+17 silly reify mark retired [ '/data/node_modules/@babel/types' ]
+18 silly reify mark retired [ '/data/node_modules/@flowfuse/node-red-dashboard' ]
+19 silly reify mark retired [ '/data/node_modules/@jridgewell/sourcemap-codec' ]
+20 silly reify mark retired [ '/data/node_modules/@socket.io/component-emitter' ]
+21 silly reify mark retired [ '/data/node_modules/@types/cors' ]
+22 silly reify mark retired [ '/data/node_modules/@vue/compiler-core' ]
+23 silly reify mark retired [ '/data/node_modules/@vue/compiler-dom' ]
+24 silly reify mark retired [ '/data/node_modules/@vue/compiler-sfc' ]
+25 silly reify mark retired [ '/data/node_modules/@vue/compiler-ssr' ]
+26 silly reify mark retired [ '/data/node_modules/@vue/reactivity' ]
+27 silly reify mark retired [ '/data/node_modules/@vue/runtime-core' ]
+28 silly reify mark retired [ '/data/node_modules/@vue/runtime-dom' ]
+29 silly reify mark retired [ '/data/node_modules/@vue/server-renderer' ]
+30 silly reify mark retired [ '/data/node_modules/@vue/shared' ]
+31 silly reify mark retired [ '/data/node_modules/commander' ]
+32 silly reify mark retired [ '/data/node_modules/core-js' ]
+33 silly reify mark retired [ '/data/node_modules/csstype' ]
+34 silly reify mark retired [ '/data/node_modules/d3' ]
+35 silly reify mark retired [ '/data/node_modules/d3-array' ]
+36 silly reify mark retired [ '/data/node_modules/d3-axis' ]
+37 silly reify mark retired [ '/data/node_modules/d3-brush' ]
+38 silly reify mark retired [ '/data/node_modules/d3-chord' ]
+39 silly reify mark retired [ '/data/node_modules/d3-color' ]
+40 silly reify mark retired [ '/data/node_modules/d3-contour' ]
+41 silly reify mark retired [ '/data/node_modules/d3-delaunay' ]
+42 silly reify mark retired [ '/data/node_modules/d3-dispatch' ]
+43 silly reify mark retired [ '/data/node_modules/d3-drag' ]
+44 silly reify mark retired [
+44 silly reify   '/data/node_modules/d3-dsv',
+44 silly reify   '/data/node_modules/.bin/csv2json',
+44 silly reify   '/data/node_modules/.bin/csv2tsv',
+44 silly reify   '/data/node_modules/.bin/dsv2dsv',
+44 silly reify   '/data/node_modules/.bin/dsv2json',
+44 silly reify   '/data/node_modules/.bin/json2csv',
+44 silly reify   '/data/node_modules/.bin/json2dsv',
+44 silly reify   '/data/node_modules/.bin/json2tsv',
+44 silly reify   '/data/node_modules/.bin/tsv2csv',
+44 silly reify   '/data/node_modules/.bin/tsv2json'
+44 silly reify ]
+45 silly reify mark retired [ '/data/node_modules/d3-ease' ]
+46 silly reify mark retired [ '/data/node_modules/d3-fetch' ]
+47 silly reify mark retired [ '/data/node_modules/d3-force' ]
+48 silly reify mark retired [ '/data/node_modules/d3-format' ]
+49 silly reify mark retired [ '/data/node_modules/d3-geo' ]
+50 silly reify mark retired [ '/data/node_modules/d3-hierarchy' ]
+51 silly reify mark retired [ '/data/node_modules/d3-interpolate' ]
+52 silly reify mark retired [ '/data/node_modules/d3-path' ]
+53 silly reify mark retired [ '/data/node_modules/d3-polygon' ]
+54 silly reify mark retired [ '/data/node_modules/d3-quadtree' ]
+55 silly reify mark retired [ '/data/node_modules/d3-random' ]
+56 silly reify mark retired [ '/data/node_modules/d3-scale' ]
+57 silly reify mark retired [ '/data/node_modules/d3-scale-chromatic' ]
+58 silly reify mark retired [ '/data/node_modules/d3-selection' ]
+59 silly reify mark retired [ '/data/node_modules/d3-shape' ]
+60 silly reify mark retired [ '/data/node_modules/d3-time' ]
+61 silly reify mark retired [ '/data/node_modules/d3-time-format' ]
+62 silly reify mark retired [ '/data/node_modules/d3-timer' ]
+63 silly reify mark retired [ '/data/node_modules/d3-transition' ]
+64 silly reify mark retired [ '/data/node_modules/d3-zoom' ]
+65 silly reify mark retired [ '/data/node_modules/delaunator' ]
+66 silly reify mark retired [ '/data/node_modules/echarts' ]
+67 silly reify mark retired [ '/data/node_modules/engine.io' ]
+68 silly reify mark retired [ '/data/node_modules/engine.io-parser' ]
+69 silly reify mark retired [
+69 silly reify   '/data/node_modules/escodegen',
+69 silly reify   '/data/node_modules/.bin/escodegen',
+69 silly reify   '/data/node_modules/.bin/esgenerate'
+69 silly reify ]
+70 silly reify mark retired [
+70 silly reify   '/data/node_modules/esprima',
+70 silly reify   '/data/node_modules/.bin/esparse',
+70 silly reify   '/data/node_modules/.bin/esvalidate'
+70 silly reify ]
+71 silly reify mark retired [ '/data/node_modules/estraverse' ]
+72 silly reify mark retired [ '/data/node_modules/estree-walker' ]
+73 silly reify mark retired [ '/data/node_modules/esutils' ]
+74 silly reify mark retired [ '/data/node_modules/internmap' ]
+75 silly reify mark retired [ '/data/node_modules/magic-string' ]
+76 silly reify mark retired [ '/data/node_modules/nanoid', '/data/node_modules/.bin/nanoid' ]
+77 silly reify mark retired [ '/data/node_modules/picocolors' ]
+78 silly reify mark retired [ '/data/node_modules/postcss' ]
+79 silly reify mark retired [ '/data/node_modules/robust-predicates' ]
+80 silly reify mark retired [ '/data/node_modules/rw' ]
+81 silly reify mark retired [ '/data/node_modules/socket.io' ]
+82 silly reify mark retired [ '/data/node_modules/socket.io-adapter' ]
+83 silly reify mark retired [ '/data/node_modules/socket.io-parser' ]
+84 silly reify mark retired [ '/data/node_modules/source-map' ]
+85 silly reify mark retired [ '/data/node_modules/source-map-js' ]
+86 silly reify mark retired [ '/data/node_modules/vue' ]
+87 silly reify mark retired [ '/data/node_modules/zrender' ]
+88 silly reify moves {
+88 silly reify   '/data/node_modules/@babel/helper-string-parser': '/data/node_modules/@babel/.helper-string-parser-H4pVhzV5',
+88 silly reify   '/data/node_modules/@babel/helper-validator-identifier': '/data/node_modules/@babel/.helper-validator-identifier-65lMf8A3',
+88 silly reify   '/data/node_modules/@babel/parser': '/data/node_modules/@babel/.parser-6D3MqtRH',
+88 silly reify   '/data/node_modules/.bin/parser': '/data/node_modules/.bin/.parser-UyDbWgpa',
+88 silly reify   '/data/node_modules/@babel/types': '/data/node_modules/@babel/.types-5mqlBHXV',
+88 silly reify   '/data/node_modules/@flowfuse/node-red-dashboard': '/data/node_modules/@flowfuse/.node-red-dashboard-HpBEdVjM',
+88 silly reify   '/data/node_modules/@jridgewell/sourcemap-codec': '/data/node_modules/@jridgewell/.sourcemap-codec-IBcvRAu8',
+88 silly reify   '/data/node_modules/@socket.io/component-emitter': '/data/node_modules/@socket.io/.component-emitter-F8WSV040',
+88 silly reify   '/data/node_modules/@types/cors': '/data/node_modules/@types/.cors-c84k8yab',
+88 silly reify   '/data/node_modules/@vue/compiler-core': '/data/node_modules/@vue/.compiler-core-9Rz6pRsw',
+88 silly reify   '/data/node_modules/@vue/compiler-dom': '/data/node_modules/@vue/.compiler-dom-bUJ2EqeE',
+88 silly reify   '/data/node_modules/@vue/compiler-sfc': '/data/node_modules/@vue/.compiler-sfc-pMfrE6Dh',
+88 silly reify   '/data/node_modules/@vue/compiler-ssr': '/data/node_modules/@vue/.compiler-ssr-urKUMzSy',
+88 silly reify   '/data/node_modules/@vue/reactivity': '/data/node_modules/@vue/.reactivity-s4KBj6kB',
+88 silly reify   '/data/node_modules/@vue/runtime-core': '/data/node_modules/@vue/.runtime-core-vttDPbRo',
+88 silly reify   '/data/node_modules/@vue/runtime-dom': '/data/node_modules/@vue/.runtime-dom-E6fqLSVG',
+88 silly reify   '/data/node_modules/@vue/server-renderer': '/data/node_modules/@vue/.server-renderer-qG4eoyy7',
+88 silly reify   '/data/node_modules/@vue/shared': '/data/node_modules/@vue/.shared-9q1JFpPt',
+88 silly reify   '/data/node_modules/commander': '/data/node_modules/.commander-JPBnCpEB',
+88 silly reify   '/data/node_modules/core-js': '/data/node_modules/.core-js-uC7tynRy',
+88 silly reify   '/data/node_modules/csstype': '/data/node_modules/.csstype-CJPprcLF',
+88 silly reify   '/data/node_modules/d3': '/data/node_modules/.d3-PtxMI2rB',
+88 silly reify   '/data/node_modules/d3-array': '/data/node_modules/.d3-array-cyanlasS',
+88 silly reify   '/data/node_modules/d3-axis': '/data/node_modules/.d3-axis-2rHgsUhz',
+88 silly reify   '/data/node_modules/d3-brush': '/data/node_modules/.d3-brush-CTRfvIVh',
+88 silly reify   '/data/node_modules/d3-chord': '/data/node_modules/.d3-chord-2W4Tr5Gv',
+88 silly reify   '/data/node_modules/d3-color': '/data/node_modules/.d3-color-WWZlF53W',
+88 silly reify   '/data/node_modules/d3-contour': '/data/node_modules/.d3-contour-kSLfHwC2',
+88 silly reify   '/data/node_modules/d3-delaunay': '/data/node_modules/.d3-delaunay-9OyMtdEe',
+88 silly reify   '/data/node_modules/d3-dispatch': '/data/node_modules/.d3-dispatch-d3VZxrKa',
+88 silly reify   '/data/node_modules/d3-drag': '/data/node_modules/.d3-drag-R7GfRdhM',
+88 silly reify   '/data/node_modules/d3-dsv': '/data/node_modules/.d3-dsv-7O7b77Ae',
+88 silly reify   '/data/node_modules/.bin/csv2json': '/data/node_modules/.bin/.csv2json-CdoZDnv3',
+88 silly reify   '/data/node_modules/.bin/csv2tsv': '/data/node_modules/.bin/.csv2tsv-bNrbqRVg',
+88 silly reify   '/data/node_modules/.bin/dsv2dsv': '/data/node_modules/.bin/.dsv2dsv-RcwMrmHn',
+88 silly reify   '/data/node_modules/.bin/dsv2json': '/data/node_modules/.bin/.dsv2json-6tBb1aWr',
+88 silly reify   '/data/node_modules/.bin/json2csv': '/data/node_modules/.bin/.json2csv-JflRnriJ',
+88 silly reify   '/data/node_modules/.bin/json2dsv': '/data/node_modules/.bin/.json2dsv-maUOkfUP',
+88 silly reify   '/data/node_modules/.bin/json2tsv': '/data/node_modules/.bin/.json2tsv-PTwT1YUD',
+88 silly reify   '/data/node_modules/.bin/tsv2csv': '/data/node_modules/.bin/.tsv2csv-uOou8dyg',
+88 silly reify   '/data/node_modules/.bin/tsv2json': '/data/node_modules/.bin/.tsv2json-KWXiEzMp',
+88 silly reify   '/data/node_modules/d3-ease': '/data/node_modules/.d3-ease-8ogq86FN',
+88 silly reify   '/data/node_modules/d3-fetch': '/data/node_modules/.d3-fetch-hOB33yBu',
+88 silly reify   '/data/node_modules/d3-force': '/data/node_modules/.d3-force-xZTRwq6s',
+88 silly reify   '/data/node_modules/d3-format': '/data/node_modules/.d3-format-2XYpF0OY',
+88 silly reify   '/data/node_modules/d3-geo': '/data/node_modules/.d3-geo-sfPzWXzB',
+88 silly reify   '/data/node_modules/d3-hierarchy': '/data/node_modules/.d3-hierarchy-KwD0RPRe',
+88 silly reify   '/data/node_modules/d3-interpolate': '/data/node_modules/.d3-interpolate-8YPTwBTF',
+88 silly reify   '/data/node_modules/d3-path': '/data/node_modules/.d3-path-0pUCjy56',
+88 silly reify   '/data/node_modules/d3-polygon': '/data/node_modules/.d3-polygon-HQQqf9el',
+88 silly reify   '/data/node_modules/d3-quadtree': '/data/node_modules/.d3-quadtree-roQ9uwY9',
+88 silly reify   '/data/node_modules/d3-random': '/data/node_modules/.d3-random-9ymtpWLd',
+88 silly reify   '/data/node_modules/d3-scale': '/data/node_modules/.d3-scale-2ccY3aYX',
+88 silly reify   '/data/node_modules/d3-scale-chromatic': '/data/node_modules/.d3-scale-chromatic-PfxK3LtN',
+88 silly reify   '/data/node_modules/d3-selection': '/data/node_modules/.d3-selection-bLHu2fuF',
+88 silly reify   '/data/node_modules/d3-shape': '/data/node_modules/.d3-shape-B2RXypy1',
+88 silly reify   '/data/node_modules/d3-time': '/data/node_modules/.d3-time-w4nacAnj',
+88 silly reify   '/data/node_modules/d3-time-format': '/data/node_modules/.d3-time-format-NMG9ICBv',
+88 silly reify   '/data/node_modules/d3-timer': '/data/node_modules/.d3-timer-puAqLrFC',
+88 silly reify   '/data/node_modules/d3-transition': '/data/node_modules/.d3-transition-XIckfYaB',
+88 silly reify   '/data/node_modules/d3-zoom': '/data/node_modules/.d3-zoom-NXMD6dhp',
+88 silly reify   '/data/node_modules/delaunator': '/data/node_modules/.delaunator-EGDj4RIE',
+88 silly reify   '/data/node_modules/echarts': '/data/node_modules/.echarts-gGWDy3dr',
+88 silly reify   '/data/node_modules/engine.io': '/data/node_modules/.engine.io-A0yD1XTu',
+88 silly reify   '/data/node_modules/engine.io-parser': '/data/node_modules/.engine.io-parser-FXeX7bsL',
+88 silly reify   '/data/node_modules/escodegen': '/data/node_modules/.escodegen-o5zuiV0h',
+88 silly reify   '/data/node_modules/.bin/escodegen': '/data/node_modules/.bin/.escodegen-bwYuGNG6',
+88 silly reify   '/data/node_modules/.bin/esgenerate': '/data/node_modules/.bin/.esgenerate-TXIYPEWl',
+88 silly reify   '/data/node_modules/esprima': '/data/node_modules/.esprima-L6qq6aLG',
+88 silly reify   '/data/node_modules/.bin/esparse': '/data/node_modules/.bin/.esparse-ezVhmHLC',
+88 silly reify   '/data/node_modules/.bin/esvalidate': '/data/node_modules/.bin/.esvalidate-keH9Df9E',
+88 silly reify   '/data/node_modules/estraverse': '/data/node_modules/.estraverse-w5bm9D9w',
+88 silly reify   '/data/node_modules/estree-walker': '/data/node_modules/.estree-walker-PyzuUCMp',
+88 silly reify   '/data/node_modules/esutils': '/data/node_modules/.esutils-e4OmO6ys',
+88 silly reify   '/data/node_modules/internmap': '/data/node_modules/.internmap-3cJqWjsz',
+88 silly reify   '/data/node_modules/magic-string': '/data/node_modules/.magic-string-quibwSs4',
+88 silly reify   '/data/node_modules/nanoid': '/data/node_modules/.nanoid-L9UPicAa',
+88 silly reify   '/data/node_modules/.bin/nanoid': '/data/node_modules/.bin/.nanoid-fNP0g3Ds',
+88 silly reify   '/data/node_modules/picocolors': '/data/node_modules/.picocolors-xFAis9xc',
+88 silly reify   '/data/node_modules/postcss': '/data/node_modules/.postcss-7W5anpNd',
+88 silly reify   '/data/node_modules/robust-predicates': '/data/node_modules/.robust-predicates-6fszSb6o',
+88 silly reify   '/data/node_modules/rw': '/data/node_modules/.rw-Ms8fp9d4',
+88 silly reify   '/data/node_modules/socket.io': '/data/node_modules/.socket.io-BXSdiCZL',
+88 silly reify   '/data/node_modules/socket.io-adapter': '/data/node_modules/.socket.io-adapter-pXd1DJl7',
+88 silly reify   '/data/node_modules/socket.io-parser': '/data/node_modules/.socket.io-parser-fLCn01HF',
+88 silly reify   '/data/node_modules/source-map': '/data/node_modules/.source-map-pKl1iUwT',
+88 silly reify   '/data/node_modules/source-map-js': '/data/node_modules/.source-map-js-domxs7k0',
+88 silly reify   '/data/node_modules/vue': '/data/node_modules/.vue-i4YtCCd3',
+88 silly reify   '/data/node_modules/zrender': '/data/node_modules/.zrender-ADbQtB0s'
+88 silly reify }
+89 silly audit bulk request {
+89 silly audit   '@babel/runtime': [ '7.28.4' ],
+89 silly audit   '@emnapi/core': [ '1.7.1' ],
+89 silly audit   '@emnapi/runtime': [ '1.7.1' ],
+89 silly audit   '@emnapi/wasi-threads': [ '1.1.0' ],
+89 silly audit   '@isaacs/fs-minipass': [ '4.0.1' ],
+89 silly audit   '@napi-rs/wasm-runtime': [ '0.2.12' ],
+89 silly audit   '@node-red/editor-api': [ '4.1.1' ],
+89 silly audit   '@node-red/editor-client': [ '4.1.1' ],
+89 silly audit   '@node-red/nodes': [ '4.1.1' ],
+89 silly audit   '@node-red/registry': [ '4.1.1' ],
+89 silly audit   '@node-red/runtime': [ '4.1.1' ],
+89 silly audit   '@node-red/util': [ '4.1.1' ],
+89 silly audit   '@node-rs/bcrypt': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-android-arm-eabi': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-android-arm64': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-darwin-arm64': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-darwin-x64': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-freebsd-x64': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-linux-arm-gnueabihf': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-linux-arm64-gnu': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-linux-arm64-musl': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-linux-x64-gnu': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-linux-x64-musl': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-wasm32-wasi': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-win32-arm64-msvc': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-win32-ia32-msvc': [ '1.10.7' ],
+89 silly audit   '@node-rs/bcrypt-win32-x64-msvc': [ '1.10.7' ],
+89 silly audit   '@sindresorhus/is': [ '5.6.0' ],
+89 silly audit   '@szmarczak/http-timer': [ '5.0.1' ],
+89 silly audit   '@tybys/wasm-util': [ '0.10.1' ],
+89 silly audit   '@types/http-cache-semantics': [ '4.0.4' ],
+89 silly audit   '@types/node': [ '24.10.1' ],
+89 silly audit   '@types/readable-stream': [ '4.0.22' ],
+89 silly audit   '@types/ws': [ '8.18.1' ],
+89 silly audit   entities: [ '2.2.0' ],
+89 silly audit   abbrev: [ '1.1.1' ],
+89 silly audit   'abort-controller': [ '3.0.0' ],
+89 silly audit   accepts: [ '1.3.8' ],
+89 silly audit   acorn: [ '8.15.0' ],
+89 silly audit   'acorn-walk': [ '8.3.4' ],
+89 silly audit   after: [ '0.8.2' ],
+89 silly audit   'agent-base': [ '6.0.2' ],
+89 silly audit   debug: [ '4.4.3', '2.6.9', '3.1.0', '4.1.1' ],
+89 silly audit   ms: [ '2.1.3', '2.0.0' ],
+89 silly audit   ajv: [ '8.17.1' ],
+89 silly audit   'ansi-colors': [ '4.1.3' ],
+89 silly audit   'ansi-regex': [ '5.0.1' ],
+89 silly audit   'ansi-styles': [ '4.3.0' ],
+89 silly audit   'append-field': [ '1.0.0' ],
+89 silly audit   argparse: [ '2.0.1' ],
+89 silly audit   'array-flatten': [ '1.1.1' ],
+89 silly audit   'arraybuffer.slice': [ '0.0.7' ],
+89 silly audit   'async-mutex': [ '0.5.0' ],
+89 silly audit   asynckit: [ '0.4.0' ],
+89 silly audit   axios: [ '1.12.2' ],
+89 silly audit   backo2: [ '1.0.2' ],
+89 silly audit   'base64-arraybuffer': [ '0.1.4' ],
+89 silly audit   'base64-js': [ '1.5.1' ],
+89 silly audit   base64id: [ '2.0.0' ],
+89 silly audit   'basic-auth': [ '2.0.1' ],
+89 silly audit   bcryptjs: [ '3.0.2' ],
+89 silly audit   bl: [ '6.1.5' ],
+89 silly audit   blob: [ '0.0.5' ],
+89 silly audit   'body-parser': [ '1.20.3' ],
+89 silly audit   'iconv-lite': [ '0.4.24', '0.6.3' ],
+89 silly audit   'raw-body': [ '2.5.2', '3.0.0' ],
+89 silly audit   boolbase: [ '1.0.0' ],
+89 silly audit   buffer: [ '6.0.3' ],
+89 silly audit   'buffer-from': [ '1.1.2' ],
+89 silly audit   busboy: [ '1.6.0' ],
+89 silly audit   bytes: [ '3.1.2' ],
+89 silly audit   'cacheable-lookup': [ '7.0.0' ],
+89 silly audit   'cacheable-request': [ '10.2.14' ],
+89 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+89 silly audit   'call-bound': [ '1.0.4' ],
+89 silly audit   chalk: [ '4.1.2' ],
+89 silly audit   cheerio: [ '1.0.0-rc.10' ],
+89 silly audit   'cheerio-select': [ '1.6.0' ],
+89 silly audit   chownr: [ '3.0.0' ],
+89 silly audit   'cli-table': [ '0.3.11' ],
+89 silly audit   clone: [ '2.1.2' ],
+89 silly audit   'color-convert': [ '2.0.1' ],
+89 silly audit   'color-name': [ '1.1.4' ],
+89 silly audit   colors: [ '1.0.3' ],
+89 silly audit   'combined-stream': [ '1.0.8' ],
+89 silly audit   commist: [ '3.2.0' ],
+89 silly audit   'component-bind': [ '1.0.0' ],
+89 silly audit   'component-emitter': [ '1.3.1', '1.2.1' ],
+89 silly audit   'component-inherit': [ '0.0.3' ],
+89 silly audit   compressible: [ '2.0.18' ],
+89 silly audit   compression: [ '1.8.1' ],
+89 silly audit   negotiator: [ '0.6.4', '0.6.3' ],
+89 silly audit   'safe-buffer': [ '5.2.1', '5.1.2' ],
+89 silly audit   'concat-stream': [ '2.0.0' ],
+89 silly audit   'readable-stream': [ '3.6.2', '4.7.0' ],
+89 silly audit   'content-disposition': [ '0.5.4' ],
+89 silly audit   'content-type': [ '1.0.5' ],
+89 silly audit   cookie: [ '0.7.2', '0.7.1', '0.4.2' ],
+89 silly audit   'cookie-parser': [ '1.4.7' ],
+89 silly audit   'cookie-signature': [ '1.0.6', '1.0.7' ],
+89 silly audit   cors: [ '2.8.5' ],
+89 silly audit   cronosjs: [ '1.7.1' ],
+89 silly audit   'css-select': [ '4.3.0' ],
+89 silly audit   'css-what': [ '6.2.2' ],
+89 silly audit   'decompress-response': [ '6.0.0' ],
+89 silly audit   'mimic-response': [ '3.1.0', '4.0.0' ],
+89 silly audit   'defer-to-connect': [ '2.0.1' ],
+89 silly audit   'delayed-stream': [ '1.0.0' ],
+89 silly audit   denque: [ '2.1.0' ],
+89 silly audit   depd: [ '2.0.0' ],
+89 silly audit   destroy: [ '1.2.0' ],
+89 silly audit   'dom-serializer': [ '1.4.1' ],
+89 silly audit   domelementtype: [ '2.3.0' ],
+89 silly audit   domhandler: [ '4.3.1' ],
+89 silly audit   domutils: [ '2.8.0' ],
+89 silly audit   'dunder-proto': [ '1.0.1' ],
+89 silly audit   tslib: [ '2.8.1' ],
+89 silly audit   'ee-first': [ '1.1.1' ],
+89 silly audit   encodeurl: [ '2.0.0', '1.0.2' ],
+89 silly audit   'engine.io': [ '3.6.2' ],
+89 silly audit   'engine.io-client': [ '3.5.5' ],
+89 silly audit   'engine.io-parser': [ '2.2.1' ],
+89 silly audit   ws: [ '8.18.3', '7.5.10' ],
+89 silly audit   enquirer: [ '2.4.1' ],
+89 silly audit   'es-define-property': [ '1.0.1' ],
+89 silly audit   'es-errors': [ '1.3.0' ],
+89 silly audit   'es-object-atoms': [ '1.1.1' ],
+89 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+89 silly audit   'escape-html': [ '1.0.3' ],
+89 silly audit   etag: [ '1.8.1' ],
+89 silly audit   'event-target-shim': [ '5.0.1' ],
+89 silly audit   events: [ '3.3.0' ],
+89 silly audit   express: [ '4.21.2' ],
+89 silly audit   'express-session': [ '1.18.2' ],
+89 silly audit   'fast-deep-equal': [ '3.1.3' ],
+89 silly audit   'fast-unique-numbers': [ '8.0.13' ],
+89 silly audit   'fast-uri': [ '3.1.0' ],
+89 silly audit   finalhandler: [ '1.3.1' ],
+89 silly audit   'follow-redirects': [ '1.15.11' ],
+89 silly audit   'form-data': [ '4.0.4' ],
+89 silly audit   'form-data-encoder': [ '2.1.4' ],
+89 silly audit   forwarded: [ '0.2.0' ],
+89 silly audit   fresh: [ '0.5.2' ],
+89 silly audit   'fs-extra': [ '11.3.0' ],
+89 silly audit   'function-bind': [ '1.1.2' ],
+89 silly audit   'get-intrinsic': [ '1.3.0' ],
+89 silly audit   'get-proto': [ '1.0.1' ],
+89 silly audit   'get-stream': [ '6.0.1' ],
+89 silly audit   gopd: [ '1.2.0' ],
+89 silly audit   got: [ '12.6.1' ],
+89 silly audit   'graceful-fs': [ '4.2.11' ],
+89 silly audit   'has-binary2': [ '1.0.3' ],
+89 silly audit   'has-cors': [ '1.1.0' ],
+89 silly audit   'has-flag': [ '4.0.0' ],
+89 silly audit   'has-symbols': [ '1.1.0' ],
+89 silly audit   'has-tostringtag': [ '1.0.2' ],
+89 silly audit   'hash-sum': [ '2.0.0' ],
+89 silly audit   hasown: [ '2.0.2' ],
+89 silly audit   'help-me': [ '5.0.0' ],
+89 silly audit   hpagent: [ '1.2.0' ],
+89 silly audit   htmlparser2: [ '6.1.0' ],
+89 silly audit   'http-cache-semantics': [ '4.2.0' ],
+89 silly audit   'http-errors': [ '2.0.0' ],
+89 silly audit   'http2-wrapper': [ '2.2.1' ],
+89 silly audit   'https-proxy-agent': [ '5.0.1' ],
+89 silly audit   i18next: [ '24.2.3' ],
+89 silly audit   ieee754: [ '1.2.1' ],
+89 silly audit   indexof: [ '0.0.1' ],
+89 silly audit   inherits: [ '2.0.4' ],
+89 silly audit   'ip-address': [ '10.1.0' ],
+89 silly audit   'ipaddr.js': [ '1.9.1' ],
+89 silly audit   'is-utf8': [ '0.2.1' ],
+89 silly audit   isarray: [ '2.0.1' ],
+89 silly audit   'js-sdsl': [ '4.3.0' ],
+89 silly audit   'js-yaml': [ '4.1.0' ],
+89 silly audit   'json-buffer': [ '3.0.1' ],
+89 silly audit   'json-schema-traverse': [ '1.0.0' ],
+89 silly audit   'json-stringify-safe': [ '5.0.1' ],
+89 silly audit   jsonata: [ '2.0.6' ],
+89 silly audit   jsonfile: [ '6.2.0' ],
+89 silly audit   keyv: [ '4.5.4' ],
+89 silly audit   'lodash.clonedeep': [ '4.5.0' ],
+89 silly audit   'lowercase-keys': [ '3.0.0' ],
+89 silly audit   'lru-cache': [ '4.1.5', '10.4.3' ],
+89 silly audit   'math-intrinsics': [ '1.1.0' ],
+89 silly audit   'media-typer': [ '1.1.0', '0.3.0' ],
+89 silly audit   memorystore: [ '1.6.7' ],
+89 silly audit   'merge-descriptors': [ '1.0.3' ],
+89 silly audit   methods: [ '1.1.2' ],
+89 silly audit   mime: [ '3.0.0', '1.6.0' ],
+89 silly audit   'mime-db': [ '1.52.0' ],
+89 silly audit   'mime-types': [ '2.1.35' ],
+89 silly audit   minimist: [ '1.2.8' ],
+89 silly audit   minipass: [ '7.1.2' ],
+89 silly audit   minizlib: [ '3.1.0' ],
+89 silly audit   mkdirp: [ '0.5.6', '3.0.1' ],
+89 silly audit   moment: [ '2.30.1' ],
+89 silly audit   'moment-timezone': [ '0.5.48' ],
+89 silly audit   mqtt: [ '5.11.0' ],
+89 silly audit   'mqtt-packet': [ '9.0.2' ],
+89 silly audit   multer: [ '2.0.2' ],
+89 silly audit   mustache: [ '4.2.0' ],
+89 silly audit   'mute-stream': [ '1.0.0' ],
+89 silly audit   'node-red': [ '4.1.1' ],
+89 silly audit   'node-red-admin': [ '4.1.2' ],
+89 silly audit   'node-red-dashboard': [ '2.19.4' ],
+89 silly audit   'socket.io': [ '2.5.1' ],
+89 silly audit   'socket.io-adapter': [ '1.1.2' ],
+89 silly audit   'socket.io-parser': [ '3.4.3', '3.3.4' ],
+89 silly audit   'node-watch': [ '0.7.4' ],
+89 silly audit   nopt: [ '5.0.0' ],
+89 silly audit   'normalize-url': [ '8.1.0' ],
+89 silly audit   'nth-check': [ '2.1.1' ],
+89 silly audit   'number-allocator': [ '1.0.14' ],
+89 silly audit   oauth2orize: [ '1.12.0' ],
+89 silly audit   'object-assign': [ '4.1.1' ],
+89 silly audit   'object-inspect': [ '1.13.4' ],
+89 silly audit   'on-finished': [ '2.4.1' ],
+89 silly audit   'on-headers': [ '1.1.0' ],
+89 silly audit   'p-cancelable': [ '3.0.0' ],
+89 silly audit   parse5: [ '6.0.1' ],
+89 silly audit   'parse5-htmlparser2-tree-adapter': [ '6.0.1' ],
+89 silly audit   parseqs: [ '0.0.6' ],
+89 silly audit   parseuri: [ '0.0.6' ],
+89 silly audit   parseurl: [ '1.3.3' ],
+89 silly audit   passport: [ '0.7.0' ],
+89 silly audit   'passport-http-bearer': [ '1.0.1' ],
+89 silly audit   'passport-oauth2-client-password': [ '0.1.2' ],
+89 silly audit   'passport-strategy': [ '1.0.0' ],
+89 silly audit   'path-to-regexp': [ '0.1.12' ],
+89 silly audit   pause: [ '0.0.1' ],
+89 silly audit   process: [ '0.11.10' ],
+89 silly audit   'process-nextick-args': [ '2.0.1' ],
+89 silly audit   'proxy-addr': [ '2.0.7' ],
+89 silly audit   'proxy-from-env': [ '1.1.0' ],
+89 silly audit   pseudomap: [ '1.0.2' ],
+89 silly audit   qs: [ '6.13.0' ],
+89 silly audit   'quick-lru': [ '5.1.1' ],
+89 silly audit   'random-bytes': [ '1.0.0' ],
+89 silly audit   'range-parser': [ '1.2.1' ],
+89 silly audit   read: [ '3.0.1' ],
+89 silly audit   reinterval: [ '1.1.0' ],
+89 silly audit   'require-from-string': [ '2.0.2' ],
+89 silly audit   'resolve-alpn': [ '1.2.1' ],
+89 silly audit   responselike: [ '3.0.0' ],
+89 silly audit   rfdc: [ '1.4.1' ],
+89 silly audit   'safer-buffer': [ '2.1.2' ],
+89 silly audit   sax: [ '1.4.3' ],
+89 silly audit   semver: [ '7.7.1' ],
+89 silly audit   send: [ '0.19.0' ],
+89 silly audit   'serve-static': [ '1.16.2' ],
+89 silly audit   setprototypeof: [ '1.2.0' ],
+89 silly audit   'side-channel': [ '1.1.0' ],
+89 silly audit   'side-channel-list': [ '1.0.0' ],
+89 silly audit   'side-channel-map': [ '1.0.1' ],
+89 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+89 silly audit   'smart-buffer': [ '4.2.0' ],
+89 silly audit   'socket.io-client': [ '2.5.0' ],
+89 silly audit   socks: [ '2.8.7' ],
+89 silly audit   split2: [ '4.2.0' ],
+89 silly audit   statuses: [ '2.0.1' ],
+89 silly audit   streamsearch: [ '1.1.0' ],
+89 silly audit   string_decoder: [ '1.3.0' ],
+89 silly audit   'strip-ansi': [ '6.0.1' ],
+89 silly audit   'supports-color': [ '7.2.0' ],
+89 silly audit   tar: [ '7.4.3' ],
+89 silly audit   yallist: [ '5.0.0', '2.1.2' ],
+89 silly audit   tldts: [ '6.1.86' ],
+89 silly audit   'tldts-core': [ '6.1.86' ],
+89 silly audit   'to-array': [ '0.1.4' ],
+89 silly audit   toidentifier: [ '1.0.1' ],
+89 silly audit   'tough-cookie': [ '5.1.2' ],
+89 silly audit   'type-is': [ '1.6.18' ],
+89 silly audit   typedarray: [ '0.0.6' ],
+89 silly audit   'uglify-js': [ '3.19.3' ],
+89 silly audit   'uid-safe': [ '2.1.5' ],
+89 silly audit   uid2: [ '0.0.4' ],
+89 silly audit   'undici-types': [ '7.16.0' ],
+89 silly audit   universalify: [ '2.0.1' ],
+89 silly audit   unpipe: [ '1.0.0' ],
+89 silly audit   'util-deprecate': [ '1.0.2' ],
+89 silly audit   'utils-merge': [ '1.0.1' ],
+89 silly audit   uuid: [ '9.0.1' ],
+89 silly audit   vary: [ '1.1.2' ],
+89 silly audit   'worker-timers': [ '7.1.8' ],
+89 silly audit   'worker-timers-broker': [ '6.1.8' ],
+89 silly audit   'worker-timers-worker': [ '7.0.71' ],
+89 silly audit   xml2js: [ '0.6.2' ],
+89 silly audit   xmlbuilder: [ '11.0.1' ],
+89 silly audit   'xmlhttprequest-ssl': [ '1.6.3' ],
+89 silly audit   xtend: [ '4.0.2' ],
+89 silly audit   yeast: [ '0.1.2' ]
+89 silly audit }
+90 verbose reify failed optional dependency /data/node_modules/@node-rs/bcrypt-win32-x64-msvc
+91 silly reify mark deleted [ '/data/node_modules/@node-rs/bcrypt-win32-x64-msvc' ]
+92 verbose reify failed optional dependency /data/node_modules/@node-rs/bcrypt-win32-ia32-msvc
+93 silly reify mark deleted [ '/data/node_modules/@node-rs/bcrypt-win32-ia32-msvc' ]
+94 verbose reify failed optional dependency /data/node_modules/@node-rs/bcrypt-win32-arm64-msvc
+95 silly reify mark deleted [ '/data/node_modules/@node-rs/bcrypt-win32-arm64-msvc' ]
+96 verbose reify failed optional dependency /data/node_modules/@node-rs/bcrypt-wasm32-wasi
+97 silly reify mark deleted [ '/data/node_modules/@node-rs/bcrypt-wasm32-wasi' ]
+98 verbose reify failed optional dependency /data/node_modules/@napi-rs/wasm-runtime
+99 silly reify mark deleted [ '/data/node_modules/@napi-rs/wasm-runtime' ]
+100 verbose reify failed optional dependency /data/node_modules/@emnapi/core
+101 silly reify mark deleted [ '/data/node_modules/@emnapi/core' ]
+102 verbose reify failed optional dependency /data/node_modules/@emnapi/runtime
+103 silly reify mark deleted [ '/data/node_modules/@emnapi/runtime' ]
+104 verbose reify failed optional dependency /data/node_modules/@tybys/wasm-util
+105 silly reify mark deleted [ '/data/node_modules/@tybys/wasm-util' ]
+106 verbose reify failed optional dependency /data/node_modules/@emnapi/wasi-threads
+107 silly reify mark deleted [ '/data/node_modules/@emnapi/wasi-threads' ]
+108 verbose reify failed optional dependency /data/node_modules/@node-rs/bcrypt-linux-arm64-musl
+109 silly reify mark deleted [ '/data/node_modules/@node-rs/bcrypt-linux-arm64-musl' ]
+110 verbose reify failed optional dependency /data/node_modules/@node-rs/bcrypt-linux-arm64-gnu
+111 silly reify mark deleted [ '/data/node_modules/@node-rs/bcrypt-linux-arm64-gnu' ]
+112 verbose reify failed optional dependency /data/node_modules/@node-rs/bcrypt-linux-arm-gnueabihf
+113 silly reify mark deleted [ '/data/node_modules/@node-rs/bcrypt-linux-arm-gnueabihf' ]
+114 verbose reify failed optional dependency /data/node_modules/@node-rs/bcrypt-freebsd-x64
+115 silly reify mark deleted [ '/data/node_modules/@node-rs/bcrypt-freebsd-x64' ]
+116 verbose reify failed optional dependency /data/node_modules/@node-rs/bcrypt-darwin-x64
+117 silly reify mark deleted [ '/data/node_modules/@node-rs/bcrypt-darwin-x64' ]
+118 verbose reify failed optional dependency /data/node_modules/@node-rs/bcrypt-darwin-arm64
+119 silly reify mark deleted [ '/data/node_modules/@node-rs/bcrypt-darwin-arm64' ]
+120 verbose reify failed optional dependency /data/node_modules/@node-rs/bcrypt-android-arm64
+121 silly reify mark deleted [ '/data/node_modules/@node-rs/bcrypt-android-arm64' ]
+122 verbose reify failed optional dependency /data/node_modules/@node-rs/bcrypt-android-arm-eabi
+123 silly reify mark deleted [ '/data/node_modules/@node-rs/bcrypt-android-arm-eabi' ]
+124 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 318ms
+125 silly audit report {
+125 silly audit report   debug: [
+125 silly audit report     {
+125 silly audit report       id: 1096792,
+125 silly audit report       url: 'https://github.com/advisories/GHSA-gxpj-cx7g-858c',
+125 silly audit report       title: 'Regular Expression Denial of Service in debug',
+125 silly audit report       severity: 'low',
+125 silly audit report       vulnerable_versions: '>=4.0.0 <4.3.1',
+125 silly audit report       cwe: [Array],
+125 silly audit report       cvss: [Object]
+125 silly audit report     }
+125 silly audit report   ],
+125 silly audit report   cookie: [
+125 silly audit report     {
+125 silly audit report       id: 1103907,
+125 silly audit report       url: 'https://github.com/advisories/GHSA-pxg6-pf52-xh8x',
+125 silly audit report       title: 'cookie accepts cookie name, path, and domain with out of bounds characters',
+125 silly audit report       severity: 'low',
+125 silly audit report       vulnerable_versions: '<0.7.0',
+125 silly audit report       cwe: [Array],
+125 silly audit report       cvss: [Object]
+125 silly audit report     }
+125 silly audit report   ],
+125 silly audit report   'js-yaml': [
+125 silly audit report     {
+125 silly audit report       id: 1109802,
+125 silly audit report       url: 'https://github.com/advisories/GHSA-mh29-5h37-fv8m',
+125 silly audit report       title: 'js-yaml has prototype pollution in merge (<<)',
+125 silly audit report       severity: 'moderate',
+125 silly audit report       vulnerable_versions: '>=4.0.0 <4.1.1',
+125 silly audit report       cwe: [Array],
+125 silly audit report       cvss: [Object]
+125 silly audit report     }
+125 silly audit report   ],
+125 silly audit report   'node-red-dashboard': [
+125 silly audit report     {
+125 silly audit report       id: 1089527,
+125 silly audit report       url: 'https://github.com/advisories/GHSA-vrv9-3x3w-ffxw',
+125 silly audit report       title: 'node-red-dashboard vulnerable to Cross-site Scripting',
+125 silly audit report       severity: 'moderate',
+125 silly audit report       vulnerable_versions: '<3.2.0',
+125 silly audit report       cwe: [Array],
+125 silly audit report       cvss: [Object]
+125 silly audit report     },
+125 silly audit report     {
+125 silly audit report       id: 1090036,
+125 silly audit report       url: 'https://github.com/advisories/GHSA-2hw7-mxvj-m455',
+125 silly audit report       title: 'Path traversal in Node-RED-Dashboard',
+125 silly audit report       severity: 'high',
+125 silly audit report       vulnerable_versions: '<2.26.2',
+125 silly audit report       cwe: [Array],
+125 silly audit report       cvss: [Object]
+125 silly audit report     }
+125 silly audit report   ],
+125 silly audit report   parseuri: [
+125 silly audit report     {
+125 silly audit report       id: 1107224,
+125 silly audit report       url: 'https://github.com/advisories/GHSA-6fx8-h7jm-663j',
+125 silly audit report       title: 'parse-uri Regular expression Denial of Service (ReDoS)',
+125 silly audit report       severity: 'moderate',
+125 silly audit report       vulnerable_versions: '<2.0.0',
+125 silly audit report       cwe: [Array],
+125 silly audit report       cvss: [Object]
+125 silly audit report     }
+125 silly audit report   ]
+125 silly audit report }
+126 silly packumentCache corgi:https://registry.npmjs.org/debug cache-miss
+127 silly packumentCache corgi:https://registry.npmjs.org/cookie cache-miss
+128 silly packumentCache corgi:https://registry.npmjs.org/js-yaml cache-miss
+129 silly packumentCache corgi:https://registry.npmjs.org/node-red-dashboard cache-miss
+130 silly packumentCache corgi:https://registry.npmjs.org/parseuri cache-miss
+131 http fetch GET 200 https://registry.npmjs.org/cookie 10ms (cache hit)
+132 silly packumentCache corgi:https://registry.npmjs.org/cookie set size:23677 disposed:false
+133 http fetch GET 200 https://registry.npmjs.org/parseuri 11ms (cache hit)
+134 silly packumentCache corgi:https://registry.npmjs.org/parseuri set size:5450 disposed:false
+135 http fetch GET 200 https://registry.npmjs.org/debug 12ms (cache hit)
+136 silly packumentCache corgi:https://registry.npmjs.org/debug set size:75577 disposed:false
+137 http fetch GET 200 https://registry.npmjs.org/node-red-dashboard 12ms (cache hit)
+138 silly packumentCache corgi:https://registry.npmjs.org/node-red-dashboard set size:297510 disposed:false
+139 http fetch GET 200 https://registry.npmjs.org/js-yaml 42ms (cache revalidated)
+140 silly packumentCache corgi:https://registry.npmjs.org/js-yaml set size:58533 disposed:false
+141 silly packumentCache corgi:https://registry.npmjs.org/engine.io cache-miss
+142 silly packumentCache corgi:https://registry.npmjs.org/socket.io cache-miss
+143 silly packumentCache corgi:https://registry.npmjs.org/socket.io-parser cache-miss
+144 http fetch GET 200 https://registry.npmjs.org/engine.io 3ms (cache hit)
+145 silly packumentCache corgi:https://registry.npmjs.org/engine.io set size:166935 disposed:false
+146 http fetch GET 200 https://registry.npmjs.org/socket.io-parser 5ms (cache hit)
+147 silly packumentCache corgi:https://registry.npmjs.org/socket.io-parser set size:62776 disposed:false
+148 http fetch GET 200 https://registry.npmjs.org/socket.io 6ms (cache hit)
+149 silly packumentCache corgi:https://registry.npmjs.org/socket.io set size:165352 disposed:false
+150 silly packumentCache corgi:https://registry.npmjs.org/@node-red%2fnodes cache-miss
+151 http fetch GET 200 https://registry.npmjs.org/@node-red%2fnodes 1689ms (cache revalidated)
+152 silly packumentCache corgi:https://registry.npmjs.org/@node-red%2fnodes set size:203358 disposed:false
+153 silly packumentCache corgi:https://registry.npmjs.org/engine.io-client cache-miss
+154 silly packumentCache corgi:https://registry.npmjs.org/socket.io-client cache-miss
+155 http fetch GET 200 https://registry.npmjs.org/engine.io-client 3ms (cache hit)
+156 silly packumentCache corgi:https://registry.npmjs.org/engine.io-client set size:220685 disposed:false
+157 http fetch GET 200 https://registry.npmjs.org/socket.io-client 6ms (cache hit)
+158 silly packumentCache corgi:https://registry.npmjs.org/socket.io-client set size:193695 disposed:false
+159 silly packumentCache corgi:https://registry.npmjs.org/node-red cache-miss
+160 http fetch GET 200 https://registry.npmjs.org/node-red 253ms (cache revalidated)
+161 silly packumentCache corgi:https://registry.npmjs.org/node-red set size:325129 disposed:false
+162 silly ADD
+163 silly ADD
+164 silly ADD
+165 silly ADD
+166 silly ADD
+167 silly ADD
+168 silly ADD
+169 silly ADD
+170 silly ADD
+171 silly ADD
+172 silly ADD
+173 silly ADD
+174 silly ADD
+175 silly ADD
+176 silly ADD
+177 silly ADD
+178 silly ADD
+179 silly REMOVE node_modules/zrender
+180 silly REMOVE node_modules/zrender/node_modules/tslib
+181 silly REMOVE node_modules/vue
+182 silly REMOVE node_modules/source-map-js
+183 silly REMOVE node_modules/source-map
+184 silly REMOVE node_modules/socket.io-parser
+185 silly REMOVE node_modules/socket.io-parser/node_modules/ms
+186 silly REMOVE node_modules/socket.io-parser/node_modules/debug
+187 silly REMOVE node_modules/socket.io-adapter
+188 silly REMOVE node_modules/socket.io-adapter/node_modules/ws
+189 silly REMOVE node_modules/socket.io-adapter/node_modules/ms
+190 silly REMOVE node_modules/socket.io-adapter/node_modules/debug
+191 silly REMOVE node_modules/socket.io
+192 silly REMOVE node_modules/socket.io/node_modules/ms
+193 silly REMOVE node_modules/socket.io/node_modules/debug
+194 silly REMOVE node_modules/rw
+195 silly REMOVE node_modules/robust-predicates
+196 silly REMOVE node_modules/postcss
+197 silly REMOVE node_modules/picocolors
+198 silly REMOVE node_modules/nanoid
+199 silly REMOVE node_modules/magic-string
+200 silly REMOVE node_modules/internmap
+201 silly REMOVE node_modules/esutils
+202 silly REMOVE node_modules/estree-walker
+203 silly REMOVE node_modules/estraverse
+204 silly REMOVE node_modules/esprima
+205 silly REMOVE node_modules/escodegen
+206 silly REMOVE node_modules/engine.io-parser
+207 silly REMOVE node_modules/engine.io
+208 silly REMOVE node_modules/engine.io/node_modules/ws
+209 silly REMOVE node_modules/engine.io/node_modules/ms
+210 silly REMOVE node_modules/engine.io/node_modules/debug
+211 silly REMOVE node_modules/echarts
+212 silly REMOVE node_modules/echarts/node_modules/tslib
+213 silly REMOVE node_modules/delaunator
+214 silly REMOVE node_modules/d3-zoom
+215 silly REMOVE node_modules/d3-transition
+216 silly REMOVE node_modules/d3-timer
+217 silly REMOVE node_modules/d3-time-format
+218 silly REMOVE node_modules/d3-time
+219 silly REMOVE node_modules/d3-shape
+220 silly REMOVE node_modules/d3-selection
+221 silly REMOVE node_modules/d3-scale-chromatic
+222 silly REMOVE node_modules/d3-scale
+223 silly REMOVE node_modules/d3-random
+224 silly REMOVE node_modules/d3-quadtree
+225 silly REMOVE node_modules/d3-polygon
+226 silly REMOVE node_modules/d3-path
+227 silly REMOVE node_modules/d3-interpolate
+228 silly REMOVE node_modules/d3-hierarchy
+229 silly REMOVE node_modules/d3-geo
+230 silly REMOVE node_modules/d3-format
+231 silly REMOVE node_modules/d3-force
+232 silly REMOVE node_modules/d3-fetch
+233 silly REMOVE node_modules/d3-ease
+234 silly REMOVE node_modules/d3-dsv
+235 silly REMOVE node_modules/d3-drag
+236 silly REMOVE node_modules/d3-dispatch
+237 silly REMOVE node_modules/d3-delaunay
+238 silly REMOVE node_modules/d3-contour
+239 silly REMOVE node_modules/d3-color
+240 silly REMOVE node_modules/d3-chord
+241 silly REMOVE node_modules/d3-brush
+242 silly REMOVE node_modules/d3-axis
+243 silly REMOVE node_modules/d3-array
+244 silly REMOVE node_modules/d3
+245 silly REMOVE node_modules/csstype
+246 silly REMOVE node_modules/core-js
+247 silly REMOVE node_modules/commander
+248 silly REMOVE node_modules/@vue/shared
+249 silly REMOVE node_modules/@vue/server-renderer
+250 silly REMOVE node_modules/@vue/runtime-dom
+251 silly REMOVE node_modules/@vue/runtime-core
+252 silly REMOVE node_modules/@vue/reactivity
+253 silly REMOVE node_modules/@vue/compiler-ssr
+254 silly REMOVE node_modules/@vue/compiler-sfc
+255 silly REMOVE node_modules/@vue/compiler-dom
+256 silly REMOVE node_modules/@vue/compiler-core
+257 silly REMOVE node_modules/@vue/compiler-core/node_modules/entities
+258 silly REMOVE node_modules/@types/cors
+259 silly REMOVE node_modules/@socket.io/component-emitter
+260 silly REMOVE node_modules/@jridgewell/sourcemap-codec
+261 silly REMOVE node_modules/@flowfuse/node-red-dashboard
+262 silly REMOVE node_modules/@babel/types
+263 silly REMOVE node_modules/@babel/parser
+264 silly REMOVE node_modules/@babel/helper-validator-identifier
+265 silly REMOVE node_modules/@babel/helper-string-parser
+266 verbose cwd /data
+267 verbose os Linux 6.14.0-36-generic
+268 verbose node v20.19.5
+269 verbose npm  v10.8.2
+270 verbose exit 0
+271 info ok

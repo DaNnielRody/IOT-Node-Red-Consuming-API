@@ -1,0 +1,47 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.19.5
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/.npmrc
+5 silly config load:file:/usr/src/node-red/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install @flowfuse/node-red-dashboard-widgets
+8 verbose argv "install" "@flowfuse/node-red-dashboard-widgets"
+9 verbose logfile logs-max:10 dir:/data/.npm/_logs/2025-12-01T17_58_39_379Z-
+10 verbose logfile /data/.npm/_logs/2025-12-01T17_58_39_379Z-debug-0.log
+11 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest @flowfuse/node-red-dashboard-widgets@*
+15 silly packumentCache full:https://registry.npmjs.org/@flowfuse%2fnode-red-dashboard-widgets cache-miss
+16 http fetch GET 404 https://registry.npmjs.org/@flowfuse%2fnode-red-dashboard-widgets 714ms (cache skip)
+17 silly placeDep ROOT @flowfuse/node-red-dashboard-widgets@ OK for: node-red-user@1.0.0 want: *
+18 verbose stack HttpErrorGeneral: 404 Not Found - GET https://registry.npmjs.org/@flowfuse%2fnode-red-dashboard-widgets - Not found
+18 verbose stack     at /usr/local/lib/node_modules/npm/node_modules/npm-registry-fetch/lib/check-response.js:95:15
+18 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+18 verbose stack     at async RegistryFetcher.packument (/usr/local/lib/node_modules/npm/node_modules/pacote/lib/registry.js:90:19)
+18 verbose stack     at async RegistryFetcher.manifest (/usr/local/lib/node_modules/npm/node_modules/pacote/lib/registry.js:128:23)
+18 verbose stack     at async #fetchManifest (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1199:20)
+18 verbose stack     at async #nodeFromEdge (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1037:19)
+18 verbose stack     at async #buildDepStep (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:901:11)
+18 verbose stack     at async Arborist.buildIdealTree (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:181:7)
+18 verbose stack     at async Promise.all (index 1)
+18 verbose stack     at async Arborist.reify (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:131:5)
+19 verbose statusCode 404
+20 verbose pkgid @flowfuse/node-red-dashboard-widgets@*
+21 error code E404
+22 error 404 Not Found - GET https://registry.npmjs.org/@flowfuse%2fnode-red-dashboard-widgets - Not found
+23 error 404
+24 error 404  '@flowfuse/node-red-dashboard-widgets@*' is not in this registry.
+25 error 404
+26 error 404 Note that you can also install from a
+27 error 404 tarball, folder, http url, or git url.
+28 silly unfinished npm timer reify 1764611919562
+29 silly unfinished npm timer reify:loadTrees 1764611919564
+30 verbose cwd /data
+31 verbose os Linux 6.14.0-36-generic
+32 verbose node v20.19.5
+33 verbose npm  v10.8.2
+34 verbose exit 1
+35 verbose code 1
+36 error A complete log of this run can be found in: /data/.npm/_logs/2025-12-01T17_58_39_379Z-debug-0.log

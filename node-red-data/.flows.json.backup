@@ -1,0 +1,171 @@
+[
+    {
+        "id": "f390638d4b6ae5fc",
+        "type": "tab",
+        "label": "Fluxo IoT",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "089a5cd15ccf97b7",
+        "type": "ui_tab",
+        "name": "Monitoramento IoT",
+        "icon": "dashboard"
+    },
+    {
+        "id": "629f85751c8202e5",
+        "type": "ui_group",
+        "name": "Sensores",
+        "tab": "089a5cd15ccf97b7",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "http_in_node",
+        "type": "http in",
+        "z": "f390638d4b6ae5fc",
+        "name": "Recebe dados",
+        "url": "/sensor-data",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 210,
+        "y": 220,
+        "wires": [
+            [
+                "debug_1",
+                "process_data"
+            ]
+        ]
+    },
+    {
+        "id": "debug_1",
+        "type": "debug",
+        "z": "f390638d4b6ae5fc",
+        "name": "Debug: Dados recebidos",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 370,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "process_data",
+        "type": "function",
+        "z": "f390638d4b6ae5fc",
+        "name": "Processar dados",
+        "func": "const { temperature, humidity, pressure } = msg.payload;\n\n// Retorna array com 4 outputs:\n// [0] HTTP Response\n// [1] Gauge Temperatura\n// [2] Gauge Umidade  \n// [3] Gauge Pressão\n\nreturn [\n    msg,                        // Output 1: HTTP Response\n    { payload: temperature },   // Output 2: Gauge Temperatura\n    { payload: humidity },      // Output 3: Gauge Umidade\n    { payload: pressure }       // Output 4: Gauge Pressão\n];",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 220,
+        "wires": [
+            [
+                "http_response"
+            ],
+            [
+                "gauge_temp",
+                "gauge_hum",
+                "gauge_pres"
+            ]
+        ]
+    },
+    {
+        "id": "http_response",
+        "type": "http response",
+        "z": "f390638d4b6ae5fc",
+        "name": "Resposta HTTP",
+        "statusCode": "200",
+        "headers": {},
+        "x": 800,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "gauge_temp",
+        "type": "ui_gauge",
+        "z": "f390638d4b6ae5fc",
+        "name": "Temperatura",
+        "group": "629f85751c8202e5",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Temperatura (°C)",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "50",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "x": 820,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "gauge_hum",
+        "type": "ui_gauge",
+        "z": "f390638d4b6ae5fc",
+        "name": "Umidade",
+        "group": "629f85751c8202e5",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Umidade (%)",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "x": 810,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "gauge_pres",
+        "type": "ui_gauge",
+        "z": "f390638d4b6ae5fc",
+        "name": "Pressão",
+        "group": "629f85751c8202e5",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Pressão (hPa)",
+        "label": "hPa",
+        "format": "{{value}}",
+        "min": "800",
+        "max": "1200",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "x": 810,
+        "y": 320,
+        "wires": []
+    }
+]
